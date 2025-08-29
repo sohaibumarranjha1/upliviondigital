@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UplivionDigital - Digital Solutions Under One Roof</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="upliviondig.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Background & shapes -->
+  <div class="grid-bg"></div>
+  <div class="gradient-overlay"></div>
+  <div class="scanlines"></div>
+  <div class="shapes-container">
+    <div class="shape shape-circle"></div>
+    <div class="shape shape-triangle"></div>
+    <div class="shape shape-square"></div>
+  </div>
+  <div id="particles"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo-link">
+        <svg class="logo-svg" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#FF5E00;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#00B2FF;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+          <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+          <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" fill="url(#logoGradient)" opacity="0.3"/>
+          <circle cx="20" cy="20" r="3" fill="url(#logoGradient)"/>
+        </svg>
+        <span class="logo-text">UplivionDigital</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#founder" class="nav-link">Founder</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="menuToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="text-rotator">
+        <div class="text-set active">
+          <h1 class="glitch-text" data-text="All Your Digital Solutions Under One Roof">All Your Digital Solutions Under One Roof</h1>
+        </div>
+        <div class="text-set">
+          <h1 class="glitch-text" data-text="Web, Apps, Branding & More">Web, Apps, Branding & More</h1>
+        </div>
+        <div class="text-set">
+          <h1 class="glitch-text" data-text="Grow Your Business With UplivionDigital">Grow Your Business With UplivionDigital</h1>
+        </div>
+      </div>
+    </div>
+    <div class="cta-container">
+      <a href="#contact" class="cta-button cta-primary">Hire Now</a>
+      <a href="#about" class="cta-button cta-secondary">Learn More</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="features" id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="features-container">
+      <ul class="service-list-static">
+        <li>💻 Web Development</li>
+        <li>📱 App Development</li>
+        <li>🎨 UI/UX</li>
+        <li>✍ Content Writing</li>
+        <li>📄 Copywriting</li>
+        <li>📧 Email Management</li>
+        <li>🖼 Ad Design</li>
+        <li>✨ Logo Design</li>
+        <li>📑 CV Design</li>
+        <li>🎭 Graphic Design</li>
+        <li>📖 Brochure Design</li>
+        <li>📰 Pamphlet Design</li>
+        <li>⚡ SEO</li>
+      
+      </ul>
+      <div class="feature-content">
+        <div class="content-panel active" id="web">
+          <h3>Why Choose Us?</h3>
+          <p>
+            At Uplivion Digital, we transform ideas into powerful digital solutions.  
+            From sleek mobile apps and full-stack web development to eye-catching logos, stunning graphics, and professional CV designs – we craft experiences that leave a mark.  
+            Our team specializes in SEO-optimized content writing, copywriting, and email management, helping brands communicate with clarity and impact.  
+            Whether it’s blog pages, landing pages, or complete digital branding, Uplivion Digital is your one-stop partner for growth, creativity, and success.
+          </p>
+          <p>
+            We craft modern, responsive, and high-performance websites that not only look stunning but also deliver seamless functionality. From startups to enterprises, our web solutions are tailored to your goals.
+            We design clean, intuitive, and user-friendly interfaces that turn ideas into experiences. Our designs ensure users stay engaged and businesses grow with better usability.
+            We create stunning visuals and graphics that communicate your brand message with creativity and impact.
+            Save time and grow your brand with our smart email management solutions. From campaigns to inbox organization, we make your communication smooth and effective.
+          </p>
+          <p>
+            Ready to elevate your business? Partner with Uplivion Digital and unlock a world of creative possibilities, expert support, and results-driven strategies. Let’s build your digital success story together—contact us today for a free consultation and see how we can help your brand stand out in the digital world!
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <div class="testimonials">
+      <h2 class="section-title">What Our Clients Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">💬 
+          <p>"Uplivion turned my raw idea into a sleek app that people actually love using."</p>
+          <h4>- Abdur Rafay</h4>
+        </div>
+        <div class="testimonial-card">🌟 
+          <p>"The web design was futuristic, clean and lightning fast. Highly recommended!"</p>
+          <h4>- Muneeb Shafique</h4>
+        </div>
+        <div class="testimonial-card">🚀 
+          <p>"They didn’t just deliver a website – they built a complete digital experience."</p>
+          <h4>- Shaban Saeed</h4>
+        </div>
+        <div class="testimonial-card">🔥 
+          <p>"Branding, graphics, CV design – all top-notch. Everything under one roof!"</p>
+          <h4>- Sabih Qureshi</h4>
+        </div>
+        <div class="testimonial-card">💡 
+          <p>"Professionalism at its best. A truly global-level digital agency."</p>
+          <h4>- Sophia Williams</h4>
+        </div>
+        <!-- Added testimonials below -->
+        <div class="testimonial-card">🎉 
+          <p>"Their attention to detail and creativity exceeded my expectations. Highly satisfied!"</p>
+          <h4>- Zainab Rizwan</h4>
+        </div>
+        <div class="testimonial-card">🧑‍💼 
+          <p>"Excellent communication and timely delivery. Will work with them again!"</p>
+          <h4>- Robert J.</h4>
+        </div>
+        <div class="testimonial-card">🖌️ 
+          <p>"From logo to website, everything was handled professionally and with great flair."</p>
+          <h4>- Awais Zia</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2 class="section-title">About UplivionDigital</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <h2>Inspiring Digital Excellence</h2>
+        <p>At UplivionDigital, our mission is to empower businesses and individuals with creative and impactful digital solutions. We believe in merging innovation with imagination to deliver unmatched results.</p>
+        <p>From web development to brand design, our diverse expertise ensures your success under one roof. We aim to create experiences that not only look stunning but also drive measurable results.</p>
+      </div>
+      <div class="about-visual"><div class="about-graphic"></div></div>
+    </div>
+    
+    <div class="about-content" style="margin-top: 80px;">
+      <div class="about-visual">
+        <div class="about-graphic-alt">
+          <div class="hexagon"></div>
+          <div class="hexagon"></div>
+          <div class="hexagon"></div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2>Driven by Creativity</h2>
+        <p>Every project is a chance to innovate. With a talented team of developers, designers, and creators, we bring bold ideas to life with precision and passion.</p>
+        <p>We don’t just design—we inspire. Let’s build your digital future together.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder Section -->
+  <section class="founder" id="founder">
+    <h2 class="section-title">Founder</h2>
+    <div class="founder-content">
+      <div class="founder-visual">
+        <img src="images/founder.jpeg" alt="Founder Photo" class="founder-photo" style="width:120px;height:120px;object-fit:cover;border-radius:50%;box-shadow:0 4px 16px #0002;margin-bottom:18px;">
+        <!-- Removed abstract box/logo below the image -->
+      </div>
+      <div class="founder-text">
+        <h3>M. Sohaib Umar Ranjha</h3>
+        <p><strong>Information Engineering Student</strong> - Foundation University</p>
+        <p>🚀 Tech Innovator </p>
+           <p>• 💻 Fullstack Developer</p>
+            <p>• 🎨 Creative Designer </p>
+            <p>• 🤖 AI Explorer</p>
+        <p>Turning imagination into impactful digital solutions with creativity, technology, and passion.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-container" style="display: flex; flex-wrap: wrap; gap: 40px;">
+      <div class="contact-info" style="flex: 1 1 300px;">
+        <h3>Contact Us</h3>
+        <div class="info-item">
+          <div class="info-icon">📧</div>
+          <div class="info-details">
+            <h4>Email</h4>
+            <p>sohaibumarranjha@gmail.com</p>
+            <p>uplivionmedia@gmail.com</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📱</div>
+          <div class="info-details">
+            <h4>Phone</h4>
+            <p>0315 5129442</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div class="info-details">
+            <h4>Location</h4>
+            <p>Rawalpindi / Islamabad</p>
+          </div>
+        </div>
+      </div>
+      <!-- Contact Form Box -->
+      <div class="contact-form-box" style="flex: 1 1 350px; background: #181c24; border-radius: 16px; padding: 32px 24px; box-shadow: 0 4px 24px rgba(0,0,0,0.12);">
+        <h3 style="margin-bottom: 18px;">Send a Message</h3>
+        <form id="contactForm" method="POST" action="https://formspree.io/f/xwpnerdj">
+          <div style="margin-bottom: 14px;">
+            <input type="text" name="name" placeholder="Your Name" required style="width:100%;padding:10px;border-radius:6px;border:1px solid #333;background:#222;color:#fff;">
+          </div>
+          <div style="margin-bottom: 14px;">
+            <input type="email" name="email" placeholder="Your Email" required style="width:100%;padding:10px;border-radius:6px;border:1px solid #333;background:#222;color:#fff;">
+          </div>
+          <div style="margin-bottom: 18px;">
+            <textarea name="message" placeholder="Your Message" rows="4" required style="width:100%;padding:10px;border-radius:6px;border:1px solid #333;background:#222;color:#fff;"></textarea>
+          </div>
+          <button type="submit" style="width:100%;padding:12px 0;background:linear-gradient(90deg,#FF5E00,#00B2FF);color:#fff;font-weight:600;border:none;border-radius:6px;cursor:pointer;">Send</button>
+        </form>
+        <div id="formStatus" style="margin-top:12px;color:#00B2FF;font-weight:500;display:none;">Thank you! Your message has been sent.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p class="copyright">© 2025 UplivionDigital. All rights reserved.</p>
+    </div>
+  </footer>
+<style>
+  /* ...existing code... */
+.glitch-text {
+  position: relative;
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  /* Subtle glitch effect */
+  text-shadow:
+    1px 0 2px #00b2ff88,
+    -1px 0 2px #ff5e0088;
+  animation: subtle-glitch 2.5s infinite linear alternate;
+}
+
+@keyframes subtle-glitch {
+  0% {
+    text-shadow:
+      1px 0 2px #00b2ff88,
+      -1px 0 2px #ff5e0088;
+    transform: none;
+  }
+  10% {
+    text-shadow:
+      2px 1px 2px #00b2ff66,
+      -2px -1px 2px #ff5e0066;
+    transform: skewX(-1deg);
+  }
+  20% {
+    text-shadow:
+      1px 0 2px #00b2ff88,
+      -1px 0 2px #ff5e0088;
+    transform: none;
+  }
+  100% {
+    text-shadow:
+      1px 0 2px #00b2ff88,
+      -1px 0 2px #ff5e0088;
+    transform: none;
+  }
+}
+/* Make service list static */
+.service-list-static {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.15rem;
+  color: #fff;
+}
+.service-list-static li {
+  background: #181c24;
+  border-radius: 8px;
+  padding: 10px 18px;
+  box-shadow: 0 2px 8px #0002;
+  margin-bottom: 0;
+  transition: none;
+  cursor: default;
+  opacity: 1;
+  border: 1px solid #222;
+  font-weight: 500;
+  user-select: text;
+}
+
+/* Remove tab styles if present */
+.feature-tabs, .tab-item {
+  display: none !important;
+}
+
+/* Founder photo styling */
+.founder-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+}
+.founder-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 120px;
+}
+.founder-photo {
+  margin-bottom: 18px;
+  border: 3px solid #00B2FF;
+}
+
+/* Responsive Styles */
+@media (max-width: 1100px) {
+  .features-container {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .about-content {
+    flex-direction: column;
+    gap: 32px;
+    align-items: flex-start;
+  }
+  .about-visual, .about-text {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 900px) {
+  .founder-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+  }
+  .founder-text {
+    text-align: center;
+    max-width: 100%;
+  }
+  .about-content {
+    flex-direction: column;
+    gap: 24px;
+    align-items: flex-start;
+  }
+  .about-visual, .about-text {
+    width: 100%;
+    max-width: 100%;
+  }
+  .testimonials-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .contact-container {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .contact-info, .contact-form-box {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-content h1,
+  .glitch-text {
+    font-size: 1.3rem !important;
+  }
+  .section-title {
+    font-size: 1.4rem;
+  }
+  .service-list-static {
+    gap: 8px 0;
+    font-size: 0.98rem;
+    flex-direction: column;
+  }
+  .service-list-static li {
+    padding: 8px 12px;
+    font-size: 0.98rem;
+  }
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .about-content,
+  .founder-content {
+    flex-direction: column;
+    gap: 18px;
+    align-items: stretch;
+  }
+  .about-visual, .about-text,
+  .founder-visual, .founder-text {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+  .cta-container {
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .cta-button {
+    width: 100%;
+    text-align: center;
+  }
+  nav .nav-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: #181c24;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 0;
+    display: none;
+    z-index: 100;
+  }
+  .nav-links.show {
+    display: flex;
+  }
+  .nav-links li {
+    width: 100%;
+    padding: 10px 24px;
+  }
+  .menu-toggle {
+    display: flex !important;
+    margin-left: auto;
+  }
+}
+
+/* Ensure nav is responsive */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+  width: 32px;
+  height: 32px;
+  justify-content: center;
+  align-items: center;
+}
+.menu-toggle span {
+  display: block;
+  height: 3px;
+  width: 24px;
+  background: #fff;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+</style>
+<script src="upliviondig.js"></script>
+<script>
+  // Mobile nav toggle
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function() {
+    navLinks.classList.toggle('show');
+    menuToggle.classList.toggle('active');
+  });
+
+  // Optional: Close nav on link click (mobile)
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      if(window.innerWidth <= 600){
+        navLinks.classList.remove('show');
+        menuToggle.classList.remove('active');
+      }
+    });
+  });
+</script>
+</body>
+</html>
